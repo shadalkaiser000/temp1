@@ -29,7 +29,7 @@ class LoginScreen extends StatelessWidget {
 
             TextButton(
               onPressed: () {
-                Navigator.pushNamed(context, AppRoutes.register);
+                Navigator.pushNamed(context, AppRoutes.login);
               },
               child: Text("Create Account"),
             ),
